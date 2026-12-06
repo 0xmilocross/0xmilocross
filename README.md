@@ -9,7 +9,6 @@ Building onchain tools &amp; infra. Occasional perps/spot trader when setups are
 - **Timezone:** `UTC+0`
 - **Website:** [0xmilocross.github.io](https://0xmilocross.github.io)
 - **X / Twitter:** [@0xmilocross](https://x.com/0xmilocross)
-- **Farcaster:** [@0xmilocross](https://warpcast.com/0xmilocross)
 
 #### Focus
 - **Infra &amp; Tooling:** Onchain monitors, RPC tooling, execution &amp; alerting pipelines (`TypeScript`, `Python`, `Rust`)
